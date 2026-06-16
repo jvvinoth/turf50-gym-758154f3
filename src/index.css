@@ -1,0 +1,46 @@
+@import url('https://api.fontshare.com/v2/css?f[]=clash-display@700&f[]=satoshi@400,500,600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Color Palette */
+  --color-primary: #0FD8C4;
+  --color-secondary: #1A1A2E;
+  --color-accent: #FF6B35;
+  --color-background: #0A0A0A;
+  --color-surface: #141414;
+  --color-surface-light: #1F1F1F;
+  --color-text: #F1F1EE;
+  --color-text-muted: #888888;
+  --color-border: rgba(255, 255, 255, 0.08);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-background text-text font-body antialiased;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+}
+
+@layer utilities {
+  .bg-gradient-radial {
+    background: radial-gradient(circle, var(--tw-gradient-stops));
+  }
+  
+  .text-balance {
+    text-wrap: balance;
+  }
+}
